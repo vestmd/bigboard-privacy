@@ -41,32 +41,36 @@
 <h1>Политика конфиденциальности BigBoard</h1>
 <p class="meta">Приложение: BigBoard — клавиатура с крупными клавишами (<code>ru.bigboard.keyboard</code>)<br>
 Дата вступления в силу: 16 декабря 2026 г.<br>
-Разработчик: Андрей Букурану. Контакт: <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a></p>
+Разработчик и ответственный за обработку данных: Андрей Букурану. Контакт:
+<a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a></p>
 
 <div class="box">
 <strong>Коротко.</strong> BigBoard — экранная клавиатура. Всё, что вы печатаете, обрабатывается
 <strong>только на вашем устройстве</strong> и никуда не отправляется. Мы не собираем ваши тексты, пароли,
-переписку, контакты и местоположение. У нас нет рекламы и аналитики. Единственные данные, покидающие
-устройство, — технический идентификатор устройства для проверки лицензии (подписки), а также звук при
-голосовом вводе, который обрабатывает служба распознавания речи вашего телефона.
+переписку, контакты и местоположение. У нас нет рекламы и аналитики. На наш сервер уходят только
+технические данные для проверки лицензии: идентификатор устройства, случайный номер установки и — если вы
+оформили подписку — токен покупки Google Play. Звук при голосовом вводе и текст, который вы просите
+прочитать вслух, обрабатывают службы речи вашего телефона, нам они не передаются.
 </div>
 
 <h2>1. Что клавиатура НЕ делает</h2>
 <ul>
-  <li>Не сохраняет и не передаёт вводимый вами текст (сообщения, пароли, номера карт, поисковые запросы).</li>
+  <li>Не сохраняет и не передаёт набранный текст целиком (сообщения, пароли, номера карт, поисковые
+      запросы). Для подсказок запоминаются только отдельные слова и пары слов — и только на телефоне
+      (раздел 2); в полях паролей не запоминается ничего.</li>
   <li>Не ведёт журнал нажатий клавиш и не передаёт их никуда.</li>
   <li>Не собирает контакты, местоположение, список установленных приложений, фотографии, историю звонков.</li>
   <li>Не содержит рекламы, рекламных идентификаторов и систем аналитики.</li>
-  <li>Не продаёт и не передаёт данные третьим лицам для маркетинга.</li>
+  <li>Не продаёт данные и не передаёт их третьим лицам для маркетинга.</li>
 </ul>
 
 <h2>2. Данные, которые остаются на устройстве</h2>
-<p>Эти данные хранятся в защищённом хранилище приложения на вашем телефоне и <strong>не передаются нам</strong>:</p>
+<p>Эти данные хранятся в закрытом хранилище приложения на вашем телефоне и <strong>не передаются нам</strong>:</p>
 <ul>
   <li><strong>Ваш личный словарь</strong> — слова, которые вы часто печатаете, и частота их использования.
       Нужен, чтобы подсказки слов становились точнее. Формируется автоматически при наборе.</li>
-  <li><strong>Слова, добавленные вручную</strong> («в словарь») и удалённые из словаря.</li>
   <li><strong>Пары слов</strong> для предсказания следующего слова.</li>
+  <li><strong>Слова, добавленные вручную</strong> («в словарь») и удалённые из словаря.</li>
   <li><strong>Быстрые фразы</strong>, которые вы сами вписали в настройках.</li>
   <li><strong>Настройки</strong>: режим раскладки, тема, размер клавиш и шрифта, цвета заливки клавиш,
       записанные жесты, выбранные языки.</li>
@@ -75,30 +79,35 @@
 для этого не происходит.</p>
 
 <h3>2.1. Резервное копирование Google</h3>
-<p>Если в системных настройках вашего телефона включено резервное копирование Android (Google One Backup),
-операционная система может копировать настройки и личный словарь приложения в ваш аккаунт Google, чтобы
-восстановить их на новом устройстве. Это делает сама операционная система; мы не имеем доступа к этим
-копиям. Отключить можно в настройках Android: «Google» → «Резервное копирование». Данные лицензии из
-резервных копий исключены.</p>
+<p>Если в системных настройках телефона включено резервное копирование Android, операционная система
+может копировать данные из этого раздела в ваш аккаунт Google, чтобы восстановить их на новом устройстве.
+Это делает сама операционная система; мы не имеем доступа к этим копиям. Отключить можно в настройках
+Android: «Google» → «Резервное копирование». Данные лицензии из резервных копий исключены.</p>
 
 <h2>3. Данные, покидающие устройство</h2>
 <table>
   <tr><th>Данные</th><th>Зачем</th><th>Кому передаются</th></tr>
   <tr>
     <td>Идентификатор устройства Android (ANDROID_ID)</td>
-    <td>Отсчёт 30-дневного бесплатного периода и проверка активной подписки. Без него бесплатный период
-        сбрасывался бы при каждой переустановке.</td>
+    <td>Отсчёт 30-дневного бесплатного периода и проверка лицензии. Без него бесплатный период
+        начинался бы заново при каждой переустановке.</td>
     <td>Наш сервер лицензий</td>
   </tr>
   <tr>
-    <td>Идентификатор установки (случайный номер, создаётся при первом запуске)</td>
-    <td>Сопоставление обращения с записями сервера при решении проблем с лицензией.</td>
+    <td>Номер установки (случайный, создаётся при первом запуске)</td>
+    <td>Сопоставление обращений с записями сервера при решении проблем с лицензией.</td>
     <td>Наш сервер лицензий</td>
   </tr>
   <tr>
-    <td>Токен покупки Google Play</td>
-    <td>Подтверждение подписки в Google Play.</td>
+    <td>Токен покупки Google Play — только если вы оформили подписку</td>
+    <td>Проверка и подтверждение подписки.</td>
     <td>Наш сервер лицензий, далее — Google Play</td>
+  </tr>
+  <tr>
+    <td>Технические сведения о соединении: IP-адрес, время запроса, тип клиента</td>
+    <td>Автоматически записываются веб-сервером при каждом обращении; нужны для защиты сервера
+        и разбора сбоев.</td>
+    <td>Наш сервер лицензий</td>
   </tr>
   <tr>
     <td>Звук с микрофона — только пока идёт голосовой ввод</td>
@@ -106,14 +115,17 @@
     <td>Служба распознавания речи вашего телефона (обычно Google). <strong>Нам не передаётся.</strong></td>
   </tr>
   <tr>
-    <td>Текст поля ввода при озвучивании</td>
-    <td>Чтение текста вслух по вашей команде (долгое нажатие Enter).</td>
+    <td>Текст, который вы сами попросили прочитать вслух: набранный текст (долгое нажатие Enter),
+        смайлик в увеличенной копии, распознанные жестом буквы (если включено эхо)</td>
+    <td>Озвучивание.</td>
     <td>Служба синтеза речи вашего телефона. <strong>Нам не передаётся.</strong></td>
   </tr>
 </table>
 
-<p>Соединение с сервером лицензий защищено шифрованием (HTTPS). Идентификатор устройства не используется
-для рекламы, профилирования или отслеживания и не связывается с вашим именем, почтой или аккаунтом.</p>
+<p>Соединение с сервером лицензий защищено шифрованием (HTTPS). Идентификаторы не используются для
+рекламы, профилирования или отслеживания и не связываются с вашим именем, почтой или аккаунтом Google.
+Сервер размещён у хостинг-провайдера Hetzner Online GmbH в Финляндии (Европейский союз); провайдер
+обслуживает сервер по нашему поручению и сам данные не использует.</p>
 
 <h3>3.1. Микрофон</h3>
 <p>Разрешение на микрофон запрашивается <strong>только когда вы сами включаете голосовой ввод</strong>
@@ -125,8 +137,14 @@
 полностью.</p>
 
 <h3>3.2. Поля паролей</h3>
-<p>В полях ввода пароля клавиатура отключает подсказки слов, проверку орфографии, строку слежения за
-текстом и озвучивание. Содержимое таких полей не обрабатывается и не запоминается.</p>
+<p>В полях ввода пароля клавиатура отключает подсказки слов, обучение личного словаря, проверку
+орфографии, строку слежения за текстом и чтение текста вслух. Содержимое таких полей не обрабатывается
+и не запоминается.</p>
+
+<h3>3.3. Оплата</h3>
+<p>Подписку продаёт и оплату принимает Google Play. Платёжные данные (номер карты, адрес и т. п.) вводятся
+в окне Google и нам недоступны; их обработку описывает политика конфиденциальности Google. Мы получаем
+только токен покупки, по которому проверяем, активна ли подписка.</p>
 
 <h2>4. Разрешения приложения</h2>
 <table>
@@ -134,28 +152,35 @@
   <tr><td>Микрофон (RECORD_AUDIO)</td><td>Голосовой ввод. Запрашивается при первом использовании, необязательно.</td></tr>
   <tr><td>Интернет (INTERNET)</td><td>Проверка лицензии на сервере. Для набора текста интернет не нужен.</td></tr>
   <tr><td>Состояние сети (ACCESS_NETWORK_STATE)</td><td>Отложить проверку лицензии до появления связи.</td></tr>
+  <tr><td>Оплата через Google Play (BILLING)</td><td>Оформление и восстановление подписки.</td></tr>
+  <tr><td>Фоновые задачи (WAKE_LOCK, RECEIVE_BOOT_COMPLETED, FOREGROUND_SERVICE)</td><td>Служебные
+      разрешения системного планировщика задач Android (WorkManager): периодически обновлять лицензию,
+      в том числе после перезагрузки телефона.</td></tr>
 </table>
 
 <h2>5. Хранение и удаление данных</h2>
 <p>Данные на устройстве хранятся, пока приложение установлено. <strong>Удаление приложения удаляет их
 полностью</strong>: личный словарь, настройки, записанные жесты. Не удаляя приложение, отдельное слово
 можно убрать из словаря долгим нажатием на него в строке слежения (красный крестик), а все данные сразу —
-в настройках Android: «Приложения» → BigBoard → «Хранилище» → «Очистить данные». На сервере лицензий хранится только идентификатор устройства
-с датой первого обращения и сведения о подписке — столько, сколько действует подписка и требует
-налоговое законодательство. Чтобы удалить эту запись, напишите на
-<a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a> — запрос обрабатывается в течение 30 дней.</p>
+в настройках Android: «Приложения» → BigBoard → «Хранилище» → «Очистить данные».</p>
+<p>На сервере лицензий хранятся идентификатор устройства и дата первого обращения (а у участников
+тестирования — отметка о бесплатной лицензии). Эта запись нужна, чтобы бесплатный период не выдавался
+повторно, поэтому хранится, пока вы её не удалите. Статус подписки на сервере не хранится — он каждый раз
+запрашивается у Google Play. Журналы веб-сервера с IP-адресами удаляются автоматически через 14 дней;
+служебные журналы сервера с идентификаторами используются только для разбора сбоев и хранятся
+ограниченное время.</p>
 
 <div class="box" id="delete-data">
 <strong>Как удалить свои данные BigBoard</strong> (English — <a href="#delete-data-en">below</a>)
 <ol>
   <li><strong>Данные на телефоне</strong> (личный словарь, настройки, жесты): удалите приложение BigBoard или
       откройте настройки Android → «Приложения» → BigBoard → «Хранилище» → «Очистить данные».</li>
-  <li><strong>Данные на сервере</strong> (идентификатор устройства, дата первого обращения, сведения о
-      подписке): напишите на <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a> с темой
-      «BigBoard — удалить данные» и укажите «Код устройства» — он показан внизу главного экрана настроек BigBoard.</li>
-  <li>Запись удаляется в течение 30 дней, о чём вы получите ответ. Хранятся дольше только сведения об
-      оплатах, которые требует налоговое законодательство. После удаления бесплатный период на этом
-      устройстве повторно не предоставляется.</li>
+  <li><strong>Данные на сервере</strong> (идентификатор устройства и дата первого обращения): напишите на
+      <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a> с темой «BigBoard — удалить данные»
+      и укажите «Код устройства» — он показан внизу главного экрана настроек BigBoard.</li>
+  <li>Запись удаляется в течение 30 дней, о чём вы получите ответ. После удаления бесплатный период на
+      этом устройстве повторно не предоставляется. Сведения об оплате хранит Google Play — их удаление
+      регулирует политика Google.</li>
 </ol>
 </div>
 
@@ -166,10 +191,11 @@
 <ul>
   <li>в приложении нет рекламы, аналитики и сторонних систем отслеживания;</li>
   <li>набранный текст не покидает устройство;</li>
-  <li>единственное, что передаётся на наш сервер, — идентификатор устройства Android (ANDROID_ID) и
-      случайный номер установки (раздел 3). Они нужны только для проверки лицензии, не связываются с
-      именем, почтой или аккаунтом и не используются для рекламы или профилирования. Рекламный
-      идентификатор, IMEI, серийные номера и MAC-адреса не собираются;</li>
+  <li>на наш сервер передаются только технические данные для проверки лицензии (раздел 3):
+      идентификатор устройства Android (ANDROID_ID), случайный номер установки и сведения о соединении,
+      а при оформленной подписке — токен покупки. Они не связываются с именем, почтой или аккаунтом и не
+      используются для рекламы или профилирования. Рекламный идентификатор, IMEI, серийные номера и
+      MAC-адреса не собираются;</li>
   <li>голосовой ввод необязателен и включается только по нажатию; звук обрабатывает служба распознавания
       речи телефона, нам он не передаётся (раздел 3.1);</li>
   <li>подписку можно оформить только через Google Play, где родители могут требовать подтверждения
@@ -178,10 +204,15 @@
 <p>Родитель или законный представитель может запросить сведения о данных ребёнка или их удаление, написав на
 <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a>.</p>
 
-<h2>7. Ваши права</h2>
-<p>Вы вправе запросить сведения о хранимых данных, их исправление или удаление, а также отозвать согласие
-(отключив соответствующие функции или удалив приложение). Для этого напишите на
-<a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a>.</p>
+<h2>7. Основания обработки и ваши права</h2>
+<p>Данные из раздела 3 обрабатываются, чтобы предоставить приложение и проверить лицензию (исполнение
+договора с вами), а также для защиты сервера от злоупотреблений (законный интерес). Голосовой ввод
+работает только по вашему действию.</p>
+<p>Вы вправе запросить сведения о хранимых данных, их исправление, удаление или ограничение обработки, а
+также возразить против обработки или отозвать согласие (отключив соответствующие функции или удалив
+приложение). Для этого напишите на <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a>.
+Если вы считаете, что ваши права нарушены, вы можете обратиться в надзорный орган по защите данных в
+вашей стране.</p>
 
 <h2>8. Изменения политики</h2>
 <p>При изменении политики обновляется дата вступления в силу вверху страницы. Существенные изменения
@@ -194,118 +225,144 @@
 <h1 lang="en">BigBoard Privacy Policy</h1>
 <p class="meta" lang="en">App: BigBoard — Large Key Keyboard (<code>ru.bigboard.keyboard</code>)<br>
 Effective date: 16 December 2026<br>
-Developer: Andrei Bucuranu. Contact: <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a></p>
+Developer and data controller: Andrei Bucuranu. Contact:
+<a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a></p>
 
 <div class="box" lang="en">
 <strong>In short.</strong> BigBoard is an on-screen keyboard. Everything you type is processed
 <strong>on your device only</strong> and is never sent anywhere. We do not collect your text, passwords,
-messages, contacts or location. There are no ads and no analytics. The only data that leaves your device
-is a technical device identifier used to verify your licence (subscription), plus audio during voice input,
-which is handled by your phone's own speech recognition service.
+messages, contacts or location. There are no ads and no analytics. Only technical data needed to verify
+your licence reaches our server: a device identifier, a random installation number and — if you subscribe —
+a Google Play purchase token. Audio during voice input and text you ask to be read aloud are handled by your
+phone's own speech services and are never sent to us.
 </div>
 
 <h2 lang="en">1. What the keyboard does NOT do</h2>
 <ul lang="en">
-  <li>Does not store or transmit the text you type (messages, passwords, card numbers, search queries).</li>
+  <li>Does not store or transmit what you type as a whole (messages, passwords, card numbers, search
+      queries). For suggestions it remembers only individual words and word pairs — on the phone only
+      (section 2); nothing at all is remembered in password fields.</li>
   <li>Does not log keystrokes or send them anywhere.</li>
-  <li>Does not collect contacts, location, installed apps, photos or call history.</li>
-  <li>Contains no advertising, no advertising identifiers and no analytics SDKs.</li>
-  <li>Does not sell or share data with third parties for marketing.</li>
+  <li>Does not collect contacts, location, the list of installed apps, photos or call history.</li>
+  <li>Contains no ads, no advertising identifiers and no analytics.</li>
+  <li>Does not sell data or share it with third parties for marketing.</li>
 </ul>
 
 <h2 lang="en">2. Data that stays on your device</h2>
-<p lang="en">Stored in the app's private storage on your phone and <strong>never sent to us</strong>:</p>
+<p lang="en">This data is kept in the app's private storage on your phone and is <strong>not sent to us</strong>:</p>
 <ul lang="en">
-  <li><strong>Your personal dictionary</strong> — words you type often and how often you use them, so word
-      suggestions get better over time. Built automatically as you type.</li>
-  <li><strong>Words you added manually</strong> ("add to dictionary") and words you removed from it.</li>
-  <li><strong>Word pairs</strong> used to predict the next word.</li>
-  <li><strong>Quick phrases</strong> you entered yourself in settings.</li>
-  <li><strong>Settings</strong>: layout mode, theme, key and font size, key colours, recorded gestures,
+  <li><strong>Your personal dictionary</strong> — words you type often and how often you use them, so that
+      suggestions get better. Built automatically as you type.</li>
+  <li><strong>Word pairs</strong> for next-word prediction.</li>
+  <li><strong>Words you added</strong> to or removed from the dictionary.</li>
+  <li><strong>Quick phrases</strong> you entered in settings.</li>
+  <li><strong>Settings</strong>: layout mode, theme, key and font size, key fill colours, recorded gestures,
       selected languages.</li>
 </ul>
-<p lang="en">Spell checking and word suggestions use dictionaries bundled inside the app. No network
-requests are made for them.</p>
+<p lang="en">Spell checking and word suggestions use dictionaries built into the app. No network access is
+needed for them.</p>
 
 <h3 lang="en">2.1. Google backup</h3>
-<p lang="en">If Android Backup (Google One Backup) is enabled in your phone's system settings, the operating
-system may copy the app's settings and personal dictionary to your Google account so they can be restored on
-a new device. This is done by the operating system; we have no access to those backups. You can turn it off
-in Android settings under "Google" → "Backup". Licence data is excluded from backups.</p>
+<p lang="en">If Android backup is turned on in your phone's settings, the operating system may copy the data
+in this section to your Google account so it can be restored on a new device. This is done by the operating
+system itself; we have no access to these copies. You can turn it off in Android settings: Google → Backup.
+Licence data is excluded from backups.</p>
 
 <h2 lang="en">3. Data that leaves your device</h2>
 <table lang="en">
-  <tr><th>Data</th><th>Why</th><th>Recipient</th></tr>
+  <tr><th>Data</th><th>Purpose</th><th>Recipient</th></tr>
   <tr>
     <td>Android device identifier (ANDROID_ID)</td>
-    <td>To count the 30-day free period and verify an active subscription. Without it the free period would
-        reset on every reinstall.</td>
+    <td>Counting the 30-day free period and verifying the licence. Without it the free period would restart
+        on every reinstall.</td>
     <td>Our licence server</td>
   </tr>
   <tr>
-    <td>Installation identifier (random value created on first launch)</td>
-    <td>To match a request with server records when troubleshooting licence issues.</td>
+    <td>Installation number (random, created on first launch)</td>
+    <td>Matching requests with server records when solving licence problems.</td>
     <td>Our licence server</td>
   </tr>
   <tr>
-    <td>Google Play purchase token</td>
-    <td>To confirm the subscription with Google Play.</td>
+    <td>Google Play purchase token — only if you subscribe</td>
+    <td>Verifying and acknowledging the subscription.</td>
     <td>Our licence server, then Google Play</td>
   </tr>
   <tr>
-    <td>Microphone audio — only while voice input is running</td>
-    <td>Speech-to-text conversion.</td>
-    <td>Your phone's speech recognition service (usually Google). <strong>Not sent to us.</strong></td>
+    <td>Technical connection data: IP address, request time, client type</td>
+    <td>Recorded automatically by the web server on every request; used to protect the server and
+        investigate failures.</td>
+    <td>Our licence server</td>
   </tr>
   <tr>
-    <td>Text of the input field when reading aloud</td>
-    <td>Reading text aloud on your command (long-press Enter).</td>
-    <td>Your phone's text-to-speech service. <strong>Not sent to us.</strong></td>
+    <td>Microphone audio — only while voice input is active</td>
+    <td>Speech-to-text.</td>
+    <td>Your phone's speech recognition service (usually Google). <strong>Never sent to us.</strong></td>
+  </tr>
+  <tr>
+    <td>Text you ask to be read aloud: typed text (long-press Enter), an emoji in the enlarged preview,
+        letters recognised from gestures (if echo is on)</td>
+    <td>Reading aloud.</td>
+    <td>Your phone's text-to-speech service. <strong>Never sent to us.</strong></td>
   </tr>
 </table>
 
-<p lang="en">The connection to the licence server is encrypted (HTTPS). The device identifier is not used for
-advertising, profiling or tracking, and is not linked to your name, email or account.</p>
+<p lang="en">The connection to the licence server is encrypted (HTTPS). The identifiers are not used for
+advertising, profiling or tracking and are not linked to your name, email or Google account. The server is
+hosted by Hetzner Online GmbH in Finland (European Union); the provider operates it on our behalf and does
+not use the data itself.</p>
 
 <h3 lang="en">3.1. Microphone</h3>
-<p lang="en">Microphone permission is requested <strong>only when you start voice input yourself</strong>
-(long-press the space bar). Recording happens only while you dictate, is shown by a microphone indicator, and
-stops when you press space again. The keyboard never records in the background and never stores audio files.
-Speech is processed by the system recognition service, governed by its provider's privacy policy (for Google:
-<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). If you do not use voice input
-you may deny the permission — the rest of the keyboard works fully.</p>
+<p lang="en">Microphone permission is requested <strong>only when you turn on voice input yourself</strong>
+(long-press the space bar). Recording happens only during dictation and is shown by the microphone indicator;
+pressing space again stops it. The keyboard never records in the background and never saves audio files.
+Speech is processed by the system recognition service, which is covered by its provider's privacy policy
+(for Google: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). If you do not
+use voice input, you can decline the permission — the rest of the keyboard works fully.</p>
 
 <h3 lang="en">3.2. Password fields</h3>
-<p lang="en">In password fields the keyboard disables word suggestions, spell checking, the text tracker bar
-and read-aloud. Content of such fields is neither processed nor remembered.</p>
+<p lang="en">In password fields the keyboard turns off word suggestions, personal dictionary learning, spell
+checking, the text-tracking strip and reading aloud. The contents of such fields are neither processed nor
+remembered.</p>
+
+<h3 lang="en">3.3. Payments</h3>
+<p lang="en">The subscription is sold and paid for through Google Play. Payment details (card number, address,
+etc.) are entered in Google's window and are not available to us; their processing is described in Google's
+privacy policy. We only receive the purchase token, which we use to check whether the subscription is
+active.</p>
 
 <h2 lang="en">4. Permissions</h2>
 <table lang="en">
   <tr><th>Permission</th><th>Purpose</th></tr>
   <tr><td>Microphone (RECORD_AUDIO)</td><td>Voice input. Requested on first use, optional.</td></tr>
-  <tr><td>Internet (INTERNET)</td><td>Licence verification. Typing itself works offline.</td></tr>
-  <tr><td>Network state (ACCESS_NETWORK_STATE)</td><td>To postpone licence checks until connectivity returns.</td></tr>
+  <tr><td>Internet (INTERNET)</td><td>Licence check on the server. Typing does not need the internet.</td></tr>
+  <tr><td>Network state (ACCESS_NETWORK_STATE)</td><td>Postpone the licence check until a connection is available.</td></tr>
+  <tr><td>Google Play billing (BILLING)</td><td>Buying and restoring the subscription.</td></tr>
+  <tr><td>Background tasks (WAKE_LOCK, RECEIVE_BOOT_COMPLETED, FOREGROUND_SERVICE)</td><td>Service permissions
+      of the Android task scheduler (WorkManager): refresh the licence periodically, including after the
+      phone restarts.</td></tr>
 </table>
 
 <h2 lang="en">5. Retention and deletion</h2>
 <p lang="en">On-device data is kept while the app is installed. <strong>Uninstalling the app deletes it
 completely</strong>: personal dictionary, settings, recorded gestures. Without uninstalling, you can remove
 a single word from the dictionary by long-pressing it in the text-tracking strip (red cross), or clear all
-data at once in Android settings: Apps → BigBoard → Storage → Clear data. The licence server stores only a device identifier with its
-first-seen date and subscription status — for as long as the subscription lasts and tax law requires. To have
-that record deleted, write to <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a>; requests are
-handled within 30 days.</p>
+data at once in Android settings: Apps → BigBoard → Storage → Clear data.</p>
+<p lang="en">The licence server stores the device identifier and the date of its first request (and, for
+testers, a free-licence mark). This record prevents the free period from being granted again, so it is kept
+until you ask us to delete it. Subscription status is not stored on the server — it is requested from Google
+Play each time. Web server logs with IP addresses are deleted automatically after 14 days; internal server
+logs with identifiers are used only to investigate failures and are kept for a limited time.</p>
 
 <div class="box" id="delete-data-en" lang="en">
 <strong>How to delete your BigBoard data</strong>
 <ol>
   <li><strong>Data on your phone</strong> (personal dictionary, settings, gestures): uninstall BigBoard, or open
       Android settings → Apps → BigBoard → Storage → Clear data.</li>
-  <li><strong>Data on our server</strong> (device identifier, first-seen date, subscription status): email
+  <li><strong>Data on our server</strong> (device identifier and first-request date): email
       <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a> with the subject “BigBoard — delete my
       data” and include your “Device code”, shown at the bottom of the main BigBoard settings screen.</li>
-  <li>The record is deleted within 30 days and you will get a reply. Only payment records required by tax
-      law are kept longer. After deletion the free period is not granted again on that device.</li>
+  <li>The record is deleted within 30 days and you will get a reply. After deletion the free period is not
+      granted again on that device. Payment records are kept by Google Play under Google's policy.</li>
 </ol>
 </div>
 
@@ -316,10 +373,10 @@ collected from them:</p>
 <ul lang="en">
   <li>there are no ads, no analytics and no third-party tracking;</li>
   <li>typed text never leaves the device;</li>
-  <li>the only data sent to our server is the Android device identifier (ANDROID_ID) and a random
-      installation number (section 3). They are used only to verify the licence, are not linked to a name,
-      email or account, and are not used for advertising or profiling. The advertising ID, IMEI, serial
-      numbers and MAC addresses are not collected;</li>
+  <li>only technical data needed to verify the licence reaches our server (section 3): the Android device
+      identifier (ANDROID_ID), a random installation number and connection data, plus a purchase token if a
+      subscription was bought. It is not linked to a name, email or account and is not used for advertising
+      or profiling. The advertising ID, IMEI, serial numbers and MAC addresses are not collected;</li>
   <li>voice input is optional and starts only when pressed; the audio is processed by the phone's speech
       recognition service and is never sent to us (section 3.1);</li>
   <li>a subscription can be bought only through Google Play, where parents can require approval for every
@@ -328,10 +385,14 @@ collected from them:</p>
 <p lang="en">A parent or legal guardian may request information about a child's data or its deletion by
 writing to <a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a>.</p>
 
-<h2 lang="en">7. Your rights</h2>
-<p lang="en">You may request information about stored data, its correction or deletion, and withdraw consent
-(by disabling the relevant features or uninstalling the app). Write to
-<a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a>.</p>
+<h2 lang="en">7. Legal basis and your rights</h2>
+<p lang="en">The data in section 3 is processed to provide the app and verify the licence (performance of a
+contract with you) and to protect the server against abuse (legitimate interest). Voice input works only
+when you start it.</p>
+<p lang="en">You may request access to stored data, its correction, deletion or restriction, object to
+processing, or withdraw consent (by turning off the relevant features or uninstalling the app). Write to
+<a href="mailto:bucurandref@gmail.com">bucurandref@gmail.com</a>. If you believe your rights have been
+violated, you may lodge a complaint with the data protection authority in your country.</p>
 
 <h2 lang="en">8. Changes to this policy</h2>
 <p lang="en">If this policy changes, the effective date at the top of the page is updated. Material changes
